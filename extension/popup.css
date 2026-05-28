@@ -1,0 +1,238 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  width: 420px;
+  background: #17181d;
+  color: #f3f4f6;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.panel {
+  padding: 18px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.topbar p {
+  margin: 4px 0 0;
+  color: #a8b0bd;
+  font-size: 12px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 128px;
+  gap: 16px;
+  align-items: center;
+}
+
+.ring-wrap {
+  position: relative;
+  width: 252px;
+  height: 252px;
+  margin: 0 auto;
+}
+
+.ring {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: conic-gradient(
+    #2dd4bf 0deg 120deg,
+    #fbbf24 120deg 260deg,
+    #f87171 260deg 360deg
+  );
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  mask: radial-gradient(circle at center, transparent 57%, black 58%);
+  -webkit-mask: radial-gradient(circle at center, transparent 57%, black 58%);
+  opacity: 0.9;
+}
+
+.ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  pointer-events: none;
+}
+
+.acceptance-value {
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.acceptance-value span {
+  font-size: 26px;
+  margin-left: 2px;
+}
+
+.acceptance-label {
+  margin-top: 4px;
+  font-size: 16px;
+  color: #d6d9df;
+}
+
+.submission-count {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 650;
+  color: #9ca3af;
+}
+
+.difficulty-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #24262d;
+  border: 1px solid #32343d;
+  padding: 13px 10px 12px;
+  text-align: left;
+}
+
+.card span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}
+
+.card h3 {
+  margin: 0 0 0 8px;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.card p {
+  margin: 9px 0 0 8px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f3f4f6;
+}
+
+.card.easy h3 {
+  color: #2dd4bf;
+}
+
+.card.easy span {
+  background: #2dd4bf;
+}
+
+.card.medium h3 {
+  color: #fbbf24;
+}
+
+.card.medium span {
+  background: #fbbf24;
+}
+
+.card.hard h3 {
+  color: #f87171;
+}
+
+.card.hard span {
+  background: #f87171;
+}
+
+.connect {
+  margin-top: 16px;
+  background: #202229;
+  border: 1px solid #30333c;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.connect label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #d1d5db;
+}
+
+.connect input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #3b3d46;
+  border-radius: 8px;
+  background: #15161b;
+  color: #f9fafb;
+  padding: 10px 11px;
+  outline: none;
+}
+
+.connect input:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button#connectLeetcode {
+  flex: 1;
+  background: #f59e0b;
+  color: #15161b;
+}
+
+button.secondary {
+  background: #2d3038;
+  color: #f3f4f6;
+}
+
+.status {
+  min-height: 18px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.hint {
+  margin: 6px 0 10px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9ca3af;
+}
+
+.hint a {
+  color: #f59e0b;
+  text-decoration: none;
+}
+
+.hint code {
+  font-size: 10px;
+  color: #e5e7eb;
+}

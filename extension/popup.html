@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeetCode Insights</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="topbar">
+        <div>
+          <h1>LeetCode</h1>
+          <p id="syncText">Connect your username to sync progress</p>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="ring-wrap">
+          <div id="ring" class="ring" aria-label="Difficulty breakdown ring"></div>
+          <div class="ring-center">
+            <div id="acceptanceValue" class="acceptance-value">0<span>%</span></div>
+            <div id="acceptanceLabel" class="acceptance-label">Acceptance</div>
+            <div id="submissionCount" class="submission-count">0 submissions</div>
+          </div>
+        </div>
+        <div class="difficulty-cards">
+          <article class="card easy">
+            <span></span>
+            <h3>Easy</h3>
+            <p id="easyCount">0/0</p>
+          </article>
+          <article class="card medium">
+            <span></span>
+            <h3>Medium</h3>
+            <p id="mediumCount">0/0</p>
+          </article>
+          <article class="card hard">
+            <span></span>
+            <h3>Hard</h3>
+            <p id="hardCount">0/0</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="connect">
+        <label for="leetcodeUsername">LeetCode Username</label>
+        <input id="leetcodeUsername" type="text" placeholder="your_username" autocomplete="off" />
+
+        <div class="actions">
+          <button id="connectLeetcode">Connect LeetCode</button>
+          <button id="openApiDocs" class="secondary">API Docs</button>
+        </div>
+        <p id="statusText" class="status"></p>
+      </section>
+
+      <section class="connect">
+        <label for="githubRepoUrl">GitHub Repo (SSH or HTTPS)</label>
+        <input
+          id="githubRepoUrl"
+          type="text"
+          placeholder="git@github.com:algopriyank/problems.git"
+          autocomplete="off"
+        />
+        <label for="githubPat">GitHub Personal Access Token</label>
+        <input id="githubPat" type="password" placeholder="ghp_..." autocomplete="off" />
+        <p class="hint">
+          SSH URL identifies the repo. PAT is used to push files (extensions cannot use SSH keys).
+          <a id="createPatLink" href="https://github.com/settings/tokens" target="_blank" rel="noreferrer">Create PAT</a>
+          with <code>repo</code> scope.
+        </p>
+        <label for="repoBranch">Branch</label>
+        <input id="repoBranch" type="text" placeholder="main" autocomplete="off" />
+
+        <div class="actions">
+          <button id="connectGithub">Connect GitHub</button>
+          <button id="syncGithubNow" class="secondary">Sync Pending</button>
+        </div>
+        <p id="githubStatusText" class="status"></p>
+      </section>
+    </main>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
